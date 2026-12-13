@@ -1,3 +1,5 @@
+### Open to new offers right now
+
 - 👋 Hi, I’m Vladislav
 - 👀 I’m interested in AI Engineering or DevOps
 - 👌 I have experince in developing Backend in Python Django and frontend on HTML + JS
